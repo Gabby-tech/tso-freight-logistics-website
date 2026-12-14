@@ -11,8 +11,8 @@ Designed and built by **Timilehin Shobande** for a client, from brand to deploym
 - Brand identity: logo (globe route + speed lanes mark), colour system (navy `#0B2545`, orange `#F26B1D`) and letterhead
 - Responsive one-page website (desktop and mobile)
 - Quote request form that opens a pre-filled WhatsApp message to the sales line (no backend required)
-- Custom domain, business email and DNS setup (MX, SPF, DKIM, DMARC)
-- Hosted on GitHub Pages
+- Custom domain, business email and DNS setup (MX, SPF, DKIM, DMARC), with DNS managed on Cloudflare
+- Hosted on Vercel with automatic deploys from `main`
 
 ## Tech
 
@@ -32,7 +32,7 @@ npx serve .
 
 ## Deploy
 
-Served by GitHub Pages from the `main` branch root. The `CNAME` file maps it to tsologistic.com.ng.
+Deployed on Vercel. Every push to `main` publishes to production at tsologistic.com.ng (DNS on Cloudflare points the domain to Vercel).
 
 ---
 
